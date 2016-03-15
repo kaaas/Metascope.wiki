@@ -14,9 +14,7 @@ At the very minimum, you should check and set if necessary:
 - the Resource Manager, Namenode, and Metastore hosts (`metascope.hadoop.*`, `metascope.metastore.*`);
 - the Kerberos Metastore principal (`metascope.kerberos.principal`);
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
-- the Schedoscope instance (`metascope.schedoscope.*`)
-
-.
+- the Schedoscope instance (`metascope.schedoscope.*`).
 
     #
     # Schedoscope configuration properties and default values
