@@ -16,7 +16,7 @@ From this point on, it is assumed that you have a running Cloudera Quickstart VM
 
 3. To configure Metascope for the Cloudera Quickstart VM, edit the application.conf file:
 
-         [cloudera@quickstart ~]$ gedit target/metascope/conf/application.conf
+         [cloudera@quickstart metascope]$ gedit target/metascope/conf/application.conf
 
 4. Set the following values:
 
@@ -26,7 +26,7 @@ From this point on, it is assumed that you have a running Cloudera Quickstart VM
 
 5. Launch Metascope
 
-         [cloudera@quickstart ~]$ sh target/metascope/start-metascope.sh
+         [cloudera@quickstart metascope]$ sh target/metascope/start-metascope.sh
 
 Go to http://localhost:8080 and log in with
 
