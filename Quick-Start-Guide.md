@@ -6,6 +6,5 @@ From this point on, it is assumed that you have a running Cloudera Quickstart VM
 
 1. Clone the Metascope git repository:
 
-
-    [cloudera@quickstart ~]$ cd ~
-    [cloudera@quickstart ~]$ git clone https://github.com/kaaas/metascope.git
+         [cloudera@quickstart ~]$ cd ~
+         [cloudera@quickstart ~]$ git clone https://github.com/kaaas/metascope.git
