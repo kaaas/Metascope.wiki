@@ -11,6 +11,8 @@ Metascope uses Hibernate to communicate with the relational database, which mean
 
 **Note:** At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
 
+To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to 'http://solrhost:solrport'
+
 # Configuration Properties
 
 Metascope makes use of the [Typesafe Config Library](https://github.com/typesafehub/config) for configuration purposes. 
