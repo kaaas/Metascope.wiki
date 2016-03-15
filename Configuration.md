@@ -1,5 +1,11 @@
 # Repository configuration
 
+Metascope uses a relational database as the main metadata repository and an [Apache Solr](http://lucene.apache.org/solr/) instance as an index for searching and filtering purposes. If Metascope is run in embedded mode (which is the default), it will create an embedded instance of [Apache Derby](https://db.apache.org/derby/) and a Solr index:
+
+* `metascope/repository/`: Local metadata repository (Derby instance)
+* `metascope/solr/`: Local Solr index
+
+
 # Configuration Properties
 
 Metascope makes use of the [Typesafe Config Library](https://github.com/typesafehub/config) for configuration purposes. 
