@@ -9,8 +9,8 @@ In near future, Metascope will be integrated into the Schedoscope project.
 # Architecture
 
 Have a closer look on how Metascope [works under the hood](https://github.com/kaaas/Metascope/wiki/Architecture)
+
+
 # Quick Start
 
 Check out the [Quick Start Guide](https://github.com/kaaas/Metascope/wiki/Quick-Start-Guide) to get started with Metascope
-
-#
