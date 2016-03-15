@@ -15,8 +15,8 @@ At the very minimum, you should check and set if necessary:
 - the Kerberos Metastore principal (`metascope.kerberos.principal`);
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
-
-
+    
+    
     #
     # Metascope configuration properties and default values
     #
