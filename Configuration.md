@@ -17,6 +17,8 @@ Metascope uses a relational database as the main metadata repository and an [Apa
 
 In production, especially when you have a huge amount of tables and partitions, it is recommended to use a standalone database and Solr instance.
 
+***
+
 **Metadata Repository**
 Metascope uses Hibernate to communicate with the relational database, which means that most of the common relational databases should suit Metascope (check https://developer.jboss.org/wiki/SupportedDatabases2) 
 
