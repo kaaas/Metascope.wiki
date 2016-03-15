@@ -32,3 +32,5 @@ Go to http://localhost:8080 and log in with
 
          username: admin
          password: admin
+
+Check out the [User Guide](User Guide) to explore all features of Metascope
