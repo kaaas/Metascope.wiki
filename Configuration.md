@@ -21,7 +21,9 @@ Metascope uses Hibernate to communicate with the relational database, which mean
 
 **Note:** At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
 
-To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to `http://solrhost:solrport`
+To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to `http://solrhost:solrport`. At the moment, it is not possible to create a Solr core (the actual index) on the fly.
+Create a core named `metascope` with the appropriate [solrconfig.xml and schema.xml](Solr Config Files) files. Check
+[How do I create a Solr Core](https://www.codeenigma.com/host/faq/how-do-i-create-solr-core-my-server#solr4)
 
 # Reference configuration
 
