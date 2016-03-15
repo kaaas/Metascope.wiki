@@ -3,6 +3,6 @@
 * [Architecture](Architecture)
 
 ### Getting Started
-* [Quick Start Guide](Quick-Sart-Guide)
-* [User Guide](User-Guide)
+* [Quick Start Guide](Quick Start Guide)
+* [User Guide](User Guide)
 * [Configuration](Configuration)
