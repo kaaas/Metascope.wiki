@@ -1,3 +1,7 @@
+# Repository configuration
+
+# Configuration Properties
+
 Metascope makes use of the [Typesafe Config Library](https://github.com/typesafehub/config) for configuration purposes. 
 
 Hence, all configuration properties and their default values are defined in and taken from the file `reference.conf` on the classpath in the JSON-like HOCON format. 
