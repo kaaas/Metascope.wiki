@@ -1,3 +1,13 @@
+# Configuration Properties
+
+Metascope makes use of the [Typesafe Config Library](https://github.com/typesafehub/config) for configuration purposes. 
+
+Hence, all configuration properties and their default values are defined in and taken from the file `reference.conf` on the classpath in the JSON-like HOCON format. 
+
+Some properties may have to be overwritten. This can happen by
+- editing the `application.conf` file in the metascope/config folder or
+- setting the system property `-Dconfig.file` pointing to a conf file when launching the JVM.
+
 # Repository configuration
 
 Metascope uses a relational database as the main metadata repository and an [Apache Solr](http://lucene.apache.org/solr/) instance as an index for searching and filtering purposes. If Metascope is run in embedded mode (which is the default), it will create an embedded instance of [Apache Derby](https://db.apache.org/derby/) and a Solr index in the metascope folder:
@@ -11,17 +21,7 @@ Metascope uses Hibernate to communicate with the relational database, which mean
 
 **Note:** At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
 
-To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to 'http://solrhost:solrport'
-
-# Configuration Properties
-
-Metascope makes use of the [Typesafe Config Library](https://github.com/typesafehub/config) for configuration purposes. 
-
-Hence, all configuration properties and their default values are defined in and taken from the file `reference.conf` on the classpath in the JSON-like HOCON format. 
-
-Some properties may have to be overwritten. This can happen by
-- editing the `application.conf` file in the metascope/config folder or
-- setting the system property `-Dconfig.file` pointing to a conf file when launching the JVM.
+To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to `http://solrhost:solrport`
 
 # Reference configuration
 
