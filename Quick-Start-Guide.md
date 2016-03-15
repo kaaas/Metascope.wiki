@@ -13,3 +13,22 @@ From this point on, it is assumed that you have a running Cloudera Quickstart VM
 
          [cloudera@quickstart ~]$ cd ~/metascope
          [cloudera@quickstart metascope]$ mvn install
+
+3. To configure Metascope for the Cloudera Quickstart VM, set the appropriate config values:
+
+         [cloudera@quickstart ~]$ gedit target/metascope/conf/application.conf
+
+Set the following values:
+
+         metascope.hadoop.namenode = "hdfs://quickstart.cloudera:8020"
+         metascope.hiveserver2.user = "cloudera"
+         metascope.hiveserver2.password = "cloudera"
+
+4. Launch Metascope
+
+         [cloudera@quickstart ~]$ sh target/metascope/start-metascope.sh
+
+Go to http://localhost:8080 and log in with
+
+         username: admin
+         password: admin
