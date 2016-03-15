@@ -8,6 +8,13 @@ Some properties may have to be overwritten. This can happen by
 - editing the `application.conf` file in the metascope/config folder or
 - setting the system property `-Dconfig.file` pointing to a conf file when launching the JVM.
 
+At the very minimum, you should check and set if necessary:
+- the Resource Manager, Namenode, and Metastore hosts (`metascope.hadoop.*`, `metascope.metastore.*`);
+- the Kerberos Metastore principal (`metascope.kerberos.principal`);
+- the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
+- the Schedoscope instance (`metascope.schedoscope.*`)
+
+
 # Repository configuration
 
 Metascope uses a relational database as the main metadata repository and an [Apache Solr](http://lucene.apache.org/solr/) instance as an index for searching and filtering purposes. If Metascope is run in embedded mode (which is the default), it will create an embedded instance of [Apache Derby](https://db.apache.org/derby/) and a Solr index in the metascope folder:
@@ -45,12 +52,6 @@ Create a core named `metascope` with the appropriate [solrconfig.xml](/kaaas/Met
 # Reference configuration
 
 Here, you find the commented default configuration of Metascope's `reference.conf`. 
-
-At the very minimum, you should check and set if necessary:
-- the Resource Manager, Namenode, and Metastore hosts (`metascope.hadoop.*`, `metascope.metastore.*`);
-- the Kerberos Metastore principal (`metascope.kerberos.principal`);
-- the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
-- the Schedoscope instance (`metascope.schedoscope.*`)
 
 For an example of how to override these settings, you can also take a look at the [Quick Start Guide](Quick Start Guide).
 
