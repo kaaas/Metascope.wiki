@@ -16,7 +16,7 @@ At the very minimum, you should check and set if necessary:
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
 
-For an example of how to override these settings, you can also take a look at the [tutorial](Open Street Map Tutorial).
+For an example of how to override these settings, you can also take a look at the .
 
     #
     # Schedoscope configuration properties and default values
