@@ -20,7 +20,9 @@ In production, especially when you have a huge amount of tables and partitions, 
 **Metadata Repository**
 Metascope uses Hibernate to communicate with the relational database, which means that most of the common relational databases should suit Metascope (check https://developer.jboss.org/wiki/SupportedDatabases2) 
 
-**Note:** At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
+Note: At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
+
+***
 
 **Metadata Index**
 To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to `http://solrhost:solrport`. The Solr instance needs a core (the actual index) named `metascope` in which it persists the indexed data. At the moment, it is not possible to create a Solr core  on the fly.
