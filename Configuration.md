@@ -39,7 +39,7 @@ Here is an example for a MySQL configuration:
 **External (Standalone) Metadata Index**
 
 To use a standalone Solr server, set the `metascope.solr.url` in the `application.conf` file to `http://solrhost:solrport`. The Solr instance needs a core (the actual index) named `metascope` in which it persists the indexed data. At the moment, it is not possible to create a Solr core  on the fly.
-Create a core named `metascope` with the appropriate [solrconfig.xml](/kaaas/Metascope/blob/master/src/main/resources/solr/metascope/conf/solrconfig.xml) and [schema.xml]((/kaaas/Metascope/blob/master/src/main/resources/solr/metascope/conf/schema.xml)) files. For further information, check
+Create a core named `metascope` with the appropriate [solrconfig.xml](/kaaas/Metascope/blob/master/src/main/resources/solr/metascope/conf/solrconfig.xml) and [schema.xml](/kaaas/Metascope/blob/master/src/main/resources/solr/metascope/conf/schema.xml)) files. For further information, check
 [How do I create a Solr Core](https://www.codeenigma.com/host/faq/how-do-i-create-solr-core-my-server#solr4)
 
 # Reference configuration
