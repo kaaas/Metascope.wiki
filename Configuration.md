@@ -16,6 +16,7 @@ At the very minimum, you should check and set if necessary:
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
 
+
     #
     # Metascope configuration properties and default values
     #
@@ -28,155 +29,155 @@ At the very minimum, you should check and set if necessary:
 
         schedoscope {
 
-    #
-    # Host where Schedoscope instance is running
-    #
+            #
+            # Host where Schedoscope instance is running
+            #
 
-    host = "localhost"
+            host = "localhost"
 
-    #
-    # Port on which the Schedoscope web service listens for connections
-    #
+            #
+            # Port on which the Schedoscope web service listens for connections
+            #
 
-      port = 20698
-  }
+            port = 20698
+        }
 
-  #
-  # Settings related to core Hadoop
-  #
+        #
+        # Settings related to core Hadoop
+        #
 
-  hadoop {
+        hadoop {
 
-    #
-    # Address and port of the HDFS namenode. Note that any locally configured Hadoop environment
-    # takes precedence.
-    #
+            #
+            # Address and port of the HDFS namenode. Note that any locally configured Hadoop environment
+            # takes precedence.
+            #
 
-      namenode = "hdfs://localhost:8020"
-  }
+            namenode = "hdfs://localhost:8020"
+        }
 
-  #
-  # Kerberos-related settings
-  #
+        #
+        # Kerberos-related settings
+        #
 
-  kerberos {
+        kerberos {
 
-    #
-    # The kerberos principal required for access to the Metastore
-    # E.g.: hive/somemachine@SOMEDOMAIN.COM
-    #
+            #
+            # The kerberos principal required for access to the Metastore
+            # E.g.: hive/somemachine@SOMEDOMAIN.COM
+            #
 
-    principal = ""
-  }
+            principal = ""
+        }
 
-  #
-  # Settings related to the Hive metastore
-  #
+        #
+        # Settings related to the Hive metastore
+        #
 
-  metastore {
+        metastore {
 
-    #
-    # Thrift URI to metastore service
-    #
+            #
+            # Thrift URI to metastore service
+            #
 
-    metastoreUri = "thrift://localhost:9083"
-  }
+            metastoreUri = "thrift://localhost:9083"
+        }
 
-  #
-  # Settings related to the Hive server
-  #
+        #
+        # Settings related to the Hive server
+        #
 
-  hiveserver2 {
+        hiveserver2 {
 
-    #
-    # Hive JDBC URL to connect to Hive Server 2
-    #
+            #
+            # Hive JDBC URL to connect to Hive Server 2
+            #
 
-    jdbcDriver = "org.apache.hive.jdbc.HiveDriver"
+            jdbcDriver = "org.apache.hive.jdbc.HiveDriver"
 
-    #
-    # Hive JDBC URL to use for issueing queries
-    #
+            #
+            # Hive JDBC URL to use for issueing queries
+            #
 
-    url = "jdbc:hive2://localhost:10000/default"
+            url = "jdbc:hive2://localhost:10000/default"
 
-    #
-    # Hive user which executes the queries
-    #
+            #
+            # Hive user which executes the queries
+            #
 
-    user = ""
+            user = ""
 
-    #
-    # Password of the defined user
-    #
+            #
+            # Password of the defined user
+            #
 
-    password = ""
-  }
+            password = ""
+        }
 
-  #
-  # Database which is used as the metadata repository.
-  # Default: embedded Apache Derby instance, which creates a local repository in the metascope directory ('.../metascope/repository')
-  #
+        #
+        # Database which is used as the metadata repository.
+        # Default: embedded Apache Derby instance, which creates a local repository in the metascope directory ('.../metascope/repository')
+        #
 
-  repository {
+        repository {
 
-    #
-    # JDBC URL to database server
-    #
+            #
+            # JDBC URL to database server
+            #
 
-    url = "jdbc:derby:{metascope.dir}/repository;create=true"
+            url = "jdbc:derby:{metascope.dir}/repository;create=true"
 
-    #
-    # database user
-    #
+            #
+            # database user
+            #
 
-    user = "sa"
+            user = "sa"
 
-    #
-    # users password
-    #
+            #
+            # users password
+            #
 
-    password = ""
+            password = ""
 
-    #
-    # Dialect to use to talk to database. For further information, visit:
-    # http://docs.jboss.org/hibernate/orm/3.5/javadocs/org/hibernate/dialect/package-summary.html
-    #
+            #
+            # Dialect to use to talk to database. For further information, visit:
+            # http://docs.jboss.org/hibernate/orm/3.5/javadocs/org/hibernate/dialect/package-summary.html
+            #
 
-    dialect = "org.hibernate.dialect.DerbyTenSevenDialect"
-  }
+            dialect = "org.hibernate.dialect.DerbyTenSevenDialect"
+        }
 
-  #
-  # Settigns relataed to the Apache Solr instance
-  #
+        #
+        # Settigns relataed to the Apache Solr instance
+        #
 
-  solr {
+        solr {
 
-    #
-    # URL to Solr instance. 
-    # Default: embedded Apache Solr instance, which creates a local index in the metascope directory ('.../metascope/solr')
-    #
+            #
+            # URL to Solr instance. 
+            # Default: embedded Apache Solr instance, which creates a local index in the metascope directory ('.../metascope/solr')
+            #
 
-    url="{metascope.dir}/solr"
-  }
+            url="{metascope.dir}/solr"
+        }
 
-  #
-  # General settings concerning logging (via SLF4J) 
-  #
+        #
+        # General settings concerning logging (via SLF4J) 
+        #
 
-  logging {
+        logging {
 
-    #
-    # Path to logfile
-    #
+            #
+            # Path to logfile
+            #
 
-    logfile = "{metascope.dir}/logs/metascope-service.log"
+            logfile = "{metascope.dir}/logs/metascope-service.log"
 
-    #
-    # Log level granularity
-    #
+            #
+            # Log level granularity
+            #
 
-    loglevel = "INFO"
-  }
+            loglevel = "INFO"
+        }
 
-}
+    }
