@@ -3,4 +3,4 @@ Metascope serves as an extension to [Schedoscope](https://github.com/ottogroup/s
 
 # Quick Start
 
-Check out the Quick Start User Guide
+Check out the [Quick Start User Guide](https://github.com/kaaas/Metascope/wiki/Quick-Start-User-Guide)
