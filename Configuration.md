@@ -15,10 +15,11 @@ At the very minimum, you should check and set if necessary:
 - the Kerberos Metastore principal (`metascope.kerberos.principal`);
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
-    
-    
+
+For an example of how to override these settings, you can also take a look at the [tutorial](Open Street Map Tutorial).
+
     #
-    # Metascope configuration properties and default values
+    # Schedoscope configuration properties and default values
     #
 
     metascope {
