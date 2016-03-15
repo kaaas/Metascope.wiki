@@ -16,7 +16,7 @@ At the very minimum, you should check and set if necessary:
 - the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
 
-
+.
 
     #
     # Schedoscope configuration properties and default values
