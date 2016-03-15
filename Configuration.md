@@ -25,6 +25,15 @@ Metascope uses Hibernate to communicate with the relational database, which mean
 
 Note: At the moment, only MySQL has been tested. Feel free to use other databases like Oracle or PostgreSQL.
 
+Here is an example for a MySQL configuration:
+
+    repository {
+        url = "jdbc:mysql://localhost/anyDatabase?createDatabaseIfNotExist=true"
+        user = "username"
+        password = "secret"
+        dialect = "org.hibernate.dialect.MySQL5Dialect"
+    }
+
 ***
 
 **External (Standalone) Metadata Index**
