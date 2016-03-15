@@ -1,2 +1,2 @@
 
-a
+![Metascope Architecture](images/arch.png)
