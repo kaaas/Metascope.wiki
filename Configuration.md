@@ -11,7 +11,7 @@ Some properties may have to be overwritten. This can happen by
 At the very minimum, you should check and set if necessary:
 - the Resource Manager, Namenode, and Metastore hosts (`metascope.hadoop.*`, `metascope.metastore.*`);
 - the Kerberos Metastore principal (`metascope.kerberos.principal`);
-- the Hive JDBC URL (`metascope.metastore.jdbcUrl`)
+- the Hive JDBC URL (`metascope.hiveserver2.url`)
 - the Schedoscope instance (`metascope.schedoscope.*`)
 
 
