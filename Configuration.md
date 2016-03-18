@@ -100,47 +100,47 @@ For an example of how to override these settings, you can also take a look at th
   	
             ldap {
   	  
-            #
-            # ldap server url
-            #
+                #
+                # ldap server url
+                #
   	  
-            url = ""
+                url = ""
   	  
-            #
-            #	ldap manager dn
-            #
+                #
+                # ldap manager dn
+                #
   	  
-            managerDn = ""
+                managerDn = ""
   	  
-            #
-            # ldap manager password
-            #
+                #
+                # ldap manager password
+                #
 
-            managerPassword = ""
+                managerPassword = ""
 
-            #
-            # ldap user dn pattern
-            #	
+                #
+                # ldap user dn pattern
+                #	
 
-            userDnPattern = ""
+                userDnPattern = ""
 
-            #
-            # ldap group search base
-            #
+                #
+                # ldap group search base
+                #
 
-            groupSearchBase = ""
+                groupSearchBase = ""
 
-            #
-            # Allowed groups to access Metascope
-            #
+                #
+                # Allowed groups to access Metascope
+                #
 
-            allowedGroups = "";
+                allowedGroups = "";
 
-            #
-            #	Admin group(s): User will have admin rights
-            #
+                #
+                #	Admin group(s): User will have admin rights
+                #
   	  
-            adminGroups = "";
+                adminGroups = "";
       
             }
   	
