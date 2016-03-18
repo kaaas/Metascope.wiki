@@ -81,6 +81,72 @@ For an example of how to override these settings, you can also take a look at th
         }
 
         #
+        # Configure authentication method
+        #
+  
+        auth {
+  
+            #
+            # Possible methods = ["simple", "ldap"]
+            # simple: custom user management
+            # ldap: external ldap directory is used for authentication
+            #
+  	
+            authentication = "simple"
+  	
+            #
+            # ldap settings
+            #
+  	
+            ldap {
+  	  
+            #
+            # ldap server url
+            #
+  	  
+            url = ""
+  	  
+            #
+            #	ldap manager dn
+            #
+  	  
+            managerDn = ""
+  	  
+            #
+            # ldap manager password
+            #
+
+            managerPassword = ""
+
+            #
+            # ldap user dn pattern
+            #	
+
+            userDnPattern = ""
+
+            #
+            # ldap group search base
+            #
+
+            groupSearchBase = ""
+
+            #
+            # Allowed groups to access Metascope
+            #
+
+            allowedGroups = "";
+
+            #
+            #	Admin group(s): User will have admin rights
+            #
+  	  
+            adminGroups = "";
+      
+            }
+  	
+        }
+
+        #
         # Settings related to core Hadoop
         #
 
